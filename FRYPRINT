@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Win a FREE Gift Card! Enter the Draw Now</title>
+    <style>
+        /* Basic placeholder styles for demonstration. You should use a separate CSS file. */
+        body { font-family: sans-serif; text-align: center; margin: 0; padding: 20px; background-color: #f4f4f9; }
+        .container { max-width: 600px; margin: 0 auto; background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h1 { color: #e94e77; font-size: 2.5em; }
+        h3 { color: #333; font-weight: 300; }
+        .gift-image { max-width: 100%; height: auto; margin: 20px 0; border-radius: 8px; }
+        .cta-form { background-color: #ffe6e6; padding: 25px; border-radius: 8px; margin-top: 25px; }
+        .cta-button { background-color: #ff0055; color: white; padding: 15px 30px; border: none; border-radius: 5px; font-size: 1.2em; font-weight: bold; cursor: pointer; margin-top: 15px; width: 100%; }
+        .benefits-list { text-align: left; list-style: none; padding: 0; }
+        .benefits-list li { margin-bottom: 10px; font-size: 1.1em; color: #555; }
+        .benefits-list li::before { content: '✅ '; margin-right: 8px; }
+        .countdown { font-size: 1.8em; color: #e94e77; font-weight: bold; margin-bottom: 15px; }
+        .input-field { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .legal-text { font-size: 0.75em; color: #888; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <p style="font-size: 1.5em; font-weight: bold;">[Your Company Logo Here]</p>
+            
+            <h1>Win a $100 Amazon Gift Card! Enter Our Free Draw Today</h1>
+            <h3>We're giving away 5 gift cards this week. Enter now for your chance to win!</h3>
+        </header>
+
+        <section class="visual">
+            <img src="placeholder-gift-card.jpg" alt="Image of a $100 Amazon Gift Card" class="gift-image">
+        </section>
+
+        <hr>
+
+        <section class="value-proposition">
+            <h2>Why You Should Enter Right Now</h2>
+            <ul class="benefits-list">
+                <li>**100% Free Entry:** No purchase necessary. It only takes 30 seconds to sign up.</li>
+                <li>**Massive Value:** The $100 gift card can be used for millions of products on Amazon.</li>
+                <li>**Stay Ahead:** Get first access to exclusive deals and future giveaways from [Your Company Name].</li>
+            </ul>
+        </section>
+
+        <section class="cta-form">
+            <p style="font-size: 1.2em; font-weight: 500;">**⏳ Hurry! Giveaway Ends in:**</p>
+            
+            <div class="countdown" id="countdown-timer">01:23:45</div>
+            
+            <p style="font-weight: bold;">Enter Your Details Below to Claim Your Free Spot in the Draw!</p>
+            
+            <form action="[YOUR_FORM_SUBMISSION_URL]" method="POST">
+                <input type="email" name="email" placeholder="*enter your best email address*" required class="input-field">
+                
+                <input type="text" name="first_name" placeholder="e.g., Sarah (Optional)" class="input-field">
+                
+                <button type="submit" class="cta-button">💥 ENTER THE DRAW NOW!</button>
+            </form>
+        </section>
+
+        <section class="trust-credibility">
+            <blockquote style="background-color: #f0f0f0; padding: 15px; border-left: 5px solid #ff0055; margin-top: 20px;">
+                "I won a $50 card in their last contest! It was so easy and legitimate. Highly recommend." - *Jessica K.*
+            </blockquote>
+
+            <p class="legal-text">Your privacy is important. We will never sell or share your email address.</p>
+            <p class="legal-text">
+                <a href="[LINK_TO_RULES]" style="color: #888;">Official Giveaway Rules/Terms and Conditions</a>
+        
+      </section>
+
+    </div>
+
+    </body>
+</html>
